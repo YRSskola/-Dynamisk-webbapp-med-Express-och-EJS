@@ -1,0 +1,15 @@
+<h1>Skriv ett inlägg</h1>
+
+<% if (error) { %>
+    <p style="color:red;"><%= error %></p>
+<% } %>
+
+<form action="/create-entry" method="POST">
+    <label for="name">Namn:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="message">Meddelande:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+
+    <button type="submit">Skicka</button>
+</form>

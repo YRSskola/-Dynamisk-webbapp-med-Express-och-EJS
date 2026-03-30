@@ -1,0 +1,14 @@
+<h1>Alla Gästboksinlägg</h1>
+
+<% if (entries.length === 0) { %>
+    <p>Inga inlägg än. Var först med att skriva!</p>
+<% } else { %>
+    <ul>
+    <% entries.forEach(entry => { %>
+        <li>
+            <strong><%= entry.name %></strong> (<%= entry.date %>): <br>
+            <%= entry.message %>
+        </li>
+    <% }) %>
+    </ul>
+<% } %>
